@@ -7,6 +7,7 @@ authors:
     given-names: "Chanuka Najira Sanka Liyanarathne"
     affiliation: "Technische Hochschule Rosenheim"
 version: 1.0.0
+doi: "10.5281/zenodo.21645945"
 date-released: 2026-07-28
 repository-code: "https://github.com/burg4987/h2-bunkering-thesis-code"
 url: "https://h2-bunkering-hamburg.streamlit.app/"
