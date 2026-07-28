@@ -1,0 +1,9 @@
+parameter_key,parameter_label,cgh2_spearman_rho,lh2_spearman_rho,gap_spearman_rho,cgh2_absolute_rank,lh2_absolute_rank,gap_absolute_rank
+electricity_price_eur_per_kwh,Electricity price,0.6356122360401227,0.7328914730489154,0.3162524141225243,1,1,3
+electrolyser_capex_eur_per_kw,Electrolyser CAPEX,0.11751335506713327,0.11737990041379928,0.0037564290255642074,5,5,8
+cgh2_storage_capex_eur_per_kg,CGH2 storage CAPEX,0.2112195042721947,0.0006160220941603701,-0.7235708073597065,4,8,1
+lh2_tank_capex_eur_per_kg,LH2 tank CAPEX,0.026675247230752513,0.17007613924476167,0.482262051202619,6,4,2
+liquefaction_energy_kwh_per_kg,Liquefaction energy,0.009020410014204113,0.056802616924025946,0.15575810981758106,8,6,5
+truck_delivery_price_eur_per_kg,Truck delivery price,-0.0171703719637037,0.010038652624386508,0.08616623682966183,7,7,7
+discount_rate,Discount rate,0.39887272747672614,0.35311691544316764,-0.14098300356582977,3,3,6
+annual_h2_throughput_kg,Annual H2 throughput,-0.5630446446744438,-0.49436870741968697,0.21391161541511605,2,2,4

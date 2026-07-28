@@ -1,0 +1,31 @@
+# Python environments
+.venv/
+venv/
+venv-1/
+
+# Python cache
+__pycache__/
+*.py[cod]
+
+# VS Code and editor settings
+.vscode/
+.idea/
+
+# Private configuration
+.env
+.streamlit/secrets.toml
+
+# Operating-system files
+Thumbs.db
+.DS_Store
+
+# Temporary files
+*.tmp
+*.log
+*.bak
+
+# Local backup
+outputs_backup_before_path_cleanup/
+
+# Thesis documents
+*.docx

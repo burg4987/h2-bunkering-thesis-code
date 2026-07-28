@@ -1,0 +1,84 @@
+{
+    "cost_base_year": 2026,
+    "currency": "EUR",
+    "annual_h2_kg": 10950.0,
+    "electricity_price_eur_per_kwh": 0.15,
+    "discount_rate": 0.07,
+    "lifetime_years": 20,
+    "crf": 0.09439292574325567,
+    "cgh2": {
+        "capex": {
+            "pathway": "CGH2",
+            "A1_electrolyser_eur": 220000.0,
+            "A2_cgh2_storage_eur": 440800.0,
+            "A3_compressor_eur": 80000.0,
+            "A4_dispenser_eur": 30000.0,
+            "A5_gas_cleaning_eur": 356000.0,
+            "A6_transformer_grid_eur": 180000.0,
+            "equipment_subtotal_eur": 1306800.0,
+            "A7_epc_eur": 196020.0,
+            "A8_contingency_eur": 196020.0,
+            "total_capex_eur": 1698840.0,
+            "annualised_capex_eur_per_year": 160358.47796967247,
+            "depreciation_eur_per_year": 84942.0
+        },
+        "opex": {
+            "pathway": "CGH2",
+            "A9_electrolyser_electricity_eur_per_year": 86231.25,
+            "A10_compression_electricity_eur_per_year": 4927.5,
+            "A11_precooling_electricity_eur_per_year": 492.75,
+            "A12_electrolyser_om_eur_per_year": 3959.9999999999995,
+            "A13_storage_compressor_om_eur_per_year": 15624.0,
+            "A14_stack_replacement_eur_per_year": 1210.0,
+            "A15_water_eur_per_year": 197.1,
+            "A16_nitrogen_eur_per_year": 2400.0,
+            "A17_boiloff_eur_per_year": 0.0,
+            "A18_truck_logistics_eur_per_year": 0.0,
+            "total_opex_eur_per_year": 115042.6
+        },
+        "total_annual_cost_eur_per_year": 275401.0779696725,
+        "lcob_eur_per_kg": 25.1507833762258
+    },
+    "lh2": {
+        "capex": {
+            "pathway": "LH2",
+            "B1_electrolyser_eur": 220000.0,
+            "B2_lh2_tank_eur": 300000.0,
+            "B3_cryogenic_pump_eur": 80000.0,
+            "B4_dispenser_eur": 30000.0,
+            "B5_gas_cleaning_eur": 356000.0,
+            "B6_transformer_grid_eur": 180000.0,
+            "equipment_subtotal_eur": 1166000.0,
+            "B7_epc_eur": 174900.0,
+            "B8_contingency_eur": 174900.0,
+            "total_capex_eur": 1515800.0,
+            "annualised_capex_eur_per_year": 143080.79684162693,
+            "depreciation_eur_per_year": 75790.0
+        },
+        "opex": {
+            "pathway": "LH2",
+            "B9_electrolyser_electricity_eur_per_year": 86231.25,
+            "B10_pump_electricity_eur_per_year": 492.75,
+            "B11_liquefaction_electricity_eur_per_year": 18067.5,
+            "B12_electrolyser_om_eur_per_year": 3959.9999999999995,
+            "B13_tank_pump_om_eur_per_year": 11400.0,
+            "B14_stack_replacement_eur_per_year": 1210.0,
+            "B15_water_eur_per_year": 197.1,
+            "B16_nitrogen_eur_per_year": 2400.0,
+            "B17_boiloff_eur_per_year": 182.5,
+            "B18_truck_delivery_eur_per_year": 5475.0,
+            "total_opex_eur_per_year": 129616.1
+        },
+        "total_annual_cost_eur_per_year": 272696.89684162696,
+        "lcob_eur_per_kg": 24.903826195582372
+    },
+    "validation": {
+        "lcob_cgh2_ok": true,
+        "lcob_lh2_ok": true,
+        "lcob_cgh2_target_ok": true,
+        "lcob_lh2_target_ok": true,
+        "lcob_cgh2_diff_pct": 0.0031148160071607783,
+        "lcob_lh2_diff_pct": 0.015366247318769136,
+        "warnings": []
+    }
+}

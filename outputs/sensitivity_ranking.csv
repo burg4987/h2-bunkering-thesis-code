@@ -1,0 +1,17 @@
+pathway,rank,parameter_key,parameter_label,impact_span_eur_per_kg,low_delta_eur_per_kg,high_delta_eur_per_kg
+CGH2,1,electricity_price_eur_per_kwh,Electricity price,11.160000000000004,-5.580000000000002,5.580000000000002
+CGH2,2,annual_h2_throughput_kg,Annual H2 throughput,11.052384643665363,7.184050018382482,-3.8683346252828805
+CGH2,3,discount_rate,Discount rate,6.807441846603087,-3.228754085971204,3.578687760631883
+CGH2,4,cgh2_storage_capex_eur_per_kg,CGH2 storage CAPEX,3.688488885913163,-1.8442444429565832,1.8442444429565796
+CGH2,5,electrolyser_capex_eur_per_kw,Electrolyser CAPEX,2.0562980578812606,-0.8812705962348311,1.1750274616464296
+CGH2,6,lh2_tank_capex_eur_per_kg,LH2 tank CAPEX,0.0,0.0,0.0
+CGH2,7,liquefaction_energy_kwh_per_kg,Liquefaction energy,0.0,0.0,0.0
+CGH2,8,truck_delivery_price_eur_per_kg,Truck delivery price,0.0,0.0,0.0
+LH2,1,electricity_price_eur_per_kwh,Electricity price,12.760000000000002,-6.380000000000003,6.379999999999999
+LH2,2,annual_h2_throughput_kg,Annual H2 throughput,9.768676612471896,6.349639798106729,-3.4190368143651675
+LH2,3,discount_rate,Discount rate,6.073980098820936,-2.8808748578530903,3.1931052409678458
+LH2,4,lh2_tank_capex_eur_per_kg,LH2 tank CAPEX,2.5103145775271045,-1.2551572887635558,1.2551572887635487
+LH2,5,electrolyser_capex_eur_per_kw,Electrolyser CAPEX,2.0562980578812606,-0.8812705962348275,1.1750274616464331
+LH2,6,liquefaction_energy_kwh_per_kg,Liquefaction energy,0.8999999999999986,-0.4499999999999993,0.4499999999999993
+LH2,7,truck_delivery_price_eur_per_kg,Truck delivery price,0.5,-0.1999999999999993,0.3000000000000007
+LH2,8,cgh2_storage_capex_eur_per_kg,CGH2 storage CAPEX,0.0,0.0,0.0

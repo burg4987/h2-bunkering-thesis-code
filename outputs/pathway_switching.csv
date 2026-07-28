@@ -1,0 +1,9 @@
+parameter_key,parameter_label,low_winner,base_winner,high_winner,pathway_switch_occurs
+electricity_price_eur_per_kwh,Electricity price,LH2,LH2,CGH2,True
+electrolyser_capex_eur_per_kw,Electrolyser CAPEX,LH2,LH2,LH2,False
+cgh2_storage_capex_eur_per_kg,CGH2 storage CAPEX,CGH2,LH2,LH2,True
+lh2_tank_capex_eur_per_kg,LH2 tank CAPEX,LH2,LH2,CGH2,True
+liquefaction_energy_kwh_per_kg,Liquefaction energy,LH2,LH2,CGH2,True
+truck_delivery_price_eur_per_kg,Truck delivery price,LH2,LH2,CGH2,True
+discount_rate,Discount rate,CGH2,LH2,LH2,True
+annual_h2_throughput_kg,Annual H2 throughput,LH2,LH2,CGH2,True

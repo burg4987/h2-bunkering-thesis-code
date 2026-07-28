@@ -1,0 +1,1441 @@
+{
+    "simulation_settings": {
+        "runs_per_scenario": 10000,
+        "random_seed": 42,
+        "sampling_method": "triangular",
+        "practical_tie_tolerance_eur_per_kg": 0.25,
+        "throughput_physical_limit_kg_per_year": 13900.0
+    },
+    "input_distributions_2026": {
+        "electricity_price_eur_per_kwh": {
+            "label": "Electricity price",
+            "distribution": "triangular",
+            "low": 0.05,
+            "mode": 0.15,
+            "high": 0.25,
+            "unit": "EUR/kWh"
+        },
+        "electrolyser_capex_eur_per_kw": {
+            "label": "Electrolyser CAPEX",
+            "distribution": "triangular",
+            "low": 1540.0,
+            "mode": 2200.0,
+            "high": 3080.0,
+            "unit": "EUR/kW"
+        },
+        "cgh2_storage_capex_eur_per_kg": {
+            "label": "CGH2 storage CAPEX",
+            "distribution": "triangular",
+            "low": 700.0,
+            "mode": 1000.0,
+            "high": 1300.0,
+            "unit": "EUR/kg H2"
+        },
+        "lh2_tank_capex_eur_per_kg": {
+            "label": "LH2 tank CAPEX",
+            "distribution": "triangular",
+            "low": 420.0,
+            "mode": 600.0,
+            "high": 780.0,
+            "unit": "EUR/kg H2"
+        },
+        "liquefaction_energy_kwh_per_kg": {
+            "label": "Liquefaction energy",
+            "distribution": "triangular",
+            "low": 8.0,
+            "mode": 11.0,
+            "high": 14.0,
+            "unit": "kWh/kg H2"
+        },
+        "truck_delivery_price_eur_per_kg": {
+            "label": "Truck delivery price",
+            "distribution": "triangular",
+            "low": 0.3,
+            "mode": 0.5,
+            "high": 0.8,
+            "unit": "EUR/kg H2"
+        },
+        "discount_rate": {
+            "label": "Discount rate",
+            "distribution": "triangular",
+            "low": 0.04,
+            "mode": 0.07,
+            "high": 0.1,
+            "unit": "fraction"
+        },
+        "annual_h2_throughput_kg": {
+            "label": "Annual H2 throughput",
+            "distribution": "triangular",
+            "low": 7665.0,
+            "mode": 10950.0,
+            "high": 13900.0,
+            "unit": "kg H2/year"
+        }
+    },
+    "input_distributions_2030": {
+        "electricity_price_eur_per_kwh": {
+            "label": "Electricity price",
+            "distribution": "triangular",
+            "low": 0.05,
+            "mode": 0.15,
+            "high": 0.25,
+            "unit": "EUR/kWh"
+        },
+        "electrolyser_capex_eur_per_kw": {
+            "label": "Electrolyser CAPEX",
+            "distribution": "triangular",
+            "low": 1540.0,
+            "mode": 2200.0,
+            "high": 3080.0,
+            "unit": "EUR/kW"
+        },
+        "cgh2_storage_capex_eur_per_kg": {
+            "label": "CGH2 storage CAPEX",
+            "distribution": "triangular",
+            "low": 200.0,
+            "mode": 300.0,
+            "high": 400.0,
+            "unit": "EUR/kg H2"
+        },
+        "lh2_tank_capex_eur_per_kg": {
+            "label": "LH2 tank CAPEX",
+            "distribution": "triangular",
+            "low": 180.0,
+            "mode": 245.0,
+            "high": 320.0,
+            "unit": "EUR/kg H2"
+        },
+        "liquefaction_energy_kwh_per_kg": {
+            "label": "Liquefaction energy",
+            "distribution": "triangular",
+            "low": 8.0,
+            "mode": 11.0,
+            "high": 14.0,
+            "unit": "kWh/kg H2"
+        },
+        "truck_delivery_price_eur_per_kg": {
+            "label": "Truck delivery price",
+            "distribution": "triangular",
+            "low": 0.3,
+            "mode": 0.5,
+            "high": 0.8,
+            "unit": "EUR/kg H2"
+        },
+        "discount_rate": {
+            "label": "Discount rate",
+            "distribution": "triangular",
+            "low": 0.04,
+            "mode": 0.07,
+            "high": 0.1,
+            "unit": "fraction"
+        },
+        "annual_h2_throughput_kg": {
+            "label": "Annual H2 throughput",
+            "distribution": "triangular",
+            "low": 7665.0,
+            "mode": 10950.0,
+            "high": 13900.0,
+            "unit": "kg H2/year"
+        }
+    },
+    "lcoh_boundary": [
+        "electrolyser",
+        "gas cleaning",
+        "transformer and grid connection",
+        "electrolysis electricity",
+        "electrolyser O&M",
+        "stack replacement",
+        "water",
+        "nitrogen"
+    ],
+    "deterministic_base_case": {
+        "cgh2_lcob_eur_per_kg": 25.1507833762258,
+        "lh2_lcob_eur_per_kg": 24.903826195582372,
+        "gap_lh2_minus_cgh2_eur_per_kg": -0.24695718064342742
+    },
+    "base_case_summary": {
+        "cgh2": {
+            "base_value": 25.15,
+            "mean": 25.656285637672934,
+            "median": 25.52489815518794,
+            "standard_deviation": 3.5209246700252983,
+            "minimum": 15.67292698930938,
+            "p05": 20.096844074872568,
+            "p25": 23.16808966272601,
+            "p50": 25.52489815518794,
+            "p75": 28.001433897985233,
+            "p95": 31.63466807145396,
+            "maximum": 42.775846447451855,
+            "coefficient_of_variation_pct": 13.723438847497379,
+            "uncertainty_interval_90": {
+                "lower": 20.096844074872568,
+                "upper": 31.63466807145396
+            },
+            "p50_deviation_from_base_pct": 1.4906487283814809
+        },
+        "lh2": {
+            "base_value": 24.9,
+            "mean": 25.388550930864135,
+            "median": 25.327657051611006,
+            "standard_deviation": 3.518506930871238,
+            "minimum": 14.823249092220918,
+            "p05": 19.76938573537021,
+            "p25": 22.89310850516247,
+            "p50": 25.327657051611006,
+            "p75": 27.7296209841815,
+            "p95": 31.300541203597845,
+            "maximum": 42.374591271174964,
+            "coefficient_of_variation_pct": 13.858636282364149,
+            "uncertainty_interval_90": {
+                "lower": 19.76938573537021,
+                "upper": 31.300541203597845
+            },
+            "p50_deviation_from_base_pct": 1.7174981992409921
+        },
+        "pathway_difference": {
+            "base_value": -0.25,
+            "mean": -0.2677347068088011,
+            "median": -0.22974497188740273,
+            "standard_deviation": 1.0624493048295958,
+            "minimum": -4.9099773755684915,
+            "p05": -2.076382150577071,
+            "p25": -0.9728487434266855,
+            "p50": -0.22974497188740273,
+            "p75": 0.4706572861853129,
+            "p95": 1.4024692664815135,
+            "maximum": 3.125119226933222,
+            "coefficient_of_variation_pct": -396.82912891391726,
+            "uncertainty_interval_90": {
+                "lower": -2.076382150577071,
+                "upper": 1.4024692664815135
+            },
+            "p50_deviation_from_base_pct": -8.10201124503891
+        },
+        "lcoh": {
+            "base_value": null,
+            "mean": 17.36994985779474,
+            "median": 17.329655324840367,
+            "standard_deviation": 2.597797766993673,
+            "minimum": 9.797120939224726,
+            "p05": 13.134047878213059,
+            "p25": 15.510386629731482,
+            "p50": 17.329655324840367,
+            "p75": 19.14545629183831,
+            "p95": 21.74143271851359,
+            "maximum": 29.13824849571378,
+            "coefficient_of_variation_pct": 14.955701013885857,
+            "uncertainty_interval_90": {
+                "lower": 13.134047878213059,
+                "upper": 21.74143271851359
+            }
+        },
+        "cgh2_infrastructure_adder": {
+            "base_value": null,
+            "mean": 8.286335779878195,
+            "median": 8.15453300900507,
+            "standard_deviation": 1.3802969403935679,
+            "minimum": 4.907145739794373,
+            "p05": 6.265038612907353,
+            "p25": 7.297139682987677,
+            "p50": 8.15453300900507,
+            "p75": 9.112429567986666,
+            "p95": 10.799619002337923,
+            "maximum": 14.326430766874179,
+            "coefficient_of_variation_pct": 16.657506732292443,
+            "uncertainty_interval_90": {
+                "lower": 6.265038612907353,
+                "upper": 10.799619002337923
+            }
+        },
+        "lh2_infrastructure_adder": {
+            "base_value": null,
+            "mean": 8.018601073069393,
+            "median": 7.943419970507252,
+            "standard_deviation": 1.1182654299834307,
+            "minimum": 4.797935883835175,
+            "p05": 6.298668605603285,
+            "p25": 7.238782757972455,
+            "p50": 7.943419970507252,
+            "p75": 8.733624110024897,
+            "p95": 10.019836339161435,
+            "maximum": 13.236342775461186,
+            "coefficient_of_variation_pct": 13.945891805730854,
+            "uncertainty_interval_90": {
+                "lower": 6.298668605603285,
+                "upper": 10.019836339161435
+            }
+        }
+    },
+    "pathway_probabilities": {
+        "number_of_runs": 10000,
+        "tie_tolerance_eur_per_kg": 0.25,
+        "mathematical": {
+            "cgh2_cheaper": {
+                "simulation_count": 4124,
+                "probability": 0.4124,
+                "probability_pct": 41.24
+            },
+            "lh2_cheaper": {
+                "simulation_count": 5876,
+                "probability": 0.5876,
+                "probability_pct": 58.76
+            },
+            "exact_tie": {
+                "simulation_count": 0,
+                "probability": 0.0,
+                "probability_pct": 0.0
+            }
+        },
+        "practical": {
+            "cgh2_clearly_cheaper": {
+                "simulation_count": 3206,
+                "probability": 0.3206,
+                "probability_pct": 32.06
+            },
+            "lh2_clearly_cheaper": {
+                "simulation_count": 4919,
+                "probability": 0.4919,
+                "probability_pct": 49.19
+            },
+            "practical_tie": {
+                "simulation_count": 1875,
+                "probability": 0.1875,
+                "probability_pct": 18.75
+            }
+        }
+    },
+    "threshold_exceedance": [
+        {
+            "pathway": "CGH2",
+            "threshold_eur_per_kg": 20.0,
+            "count_above": 9528,
+            "probability_above": 0.9528,
+            "probability_above_pct": 95.28,
+            "count_at_or_below": 472,
+            "probability_at_or_below": 0.0472,
+            "probability_at_or_below_pct": 4.72
+        },
+        {
+            "pathway": "LH2",
+            "threshold_eur_per_kg": 20.0,
+            "count_above": 9413,
+            "probability_above": 0.9413,
+            "probability_above_pct": 94.13,
+            "count_at_or_below": 587,
+            "probability_at_or_below": 0.0587,
+            "probability_at_or_below_pct": 5.87
+        },
+        {
+            "pathway": "CGH2",
+            "threshold_eur_per_kg": 25.0,
+            "count_above": 5586,
+            "probability_above": 0.5586,
+            "probability_above_pct": 55.86,
+            "count_at_or_below": 4414,
+            "probability_at_or_below": 0.4414,
+            "probability_at_or_below_pct": 44.14
+        },
+        {
+            "pathway": "LH2",
+            "threshold_eur_per_kg": 25.0,
+            "count_above": 5334,
+            "probability_above": 0.5334,
+            "probability_above_pct": 53.339999999999996,
+            "count_at_or_below": 4666,
+            "probability_at_or_below": 0.4666,
+            "probability_at_or_below_pct": 46.660000000000004
+        },
+        {
+            "pathway": "CGH2",
+            "threshold_eur_per_kg": 30.0,
+            "count_above": 1132,
+            "probability_above": 0.1132,
+            "probability_above_pct": 11.32,
+            "count_at_or_below": 8868,
+            "probability_at_or_below": 0.8868,
+            "probability_at_or_below_pct": 88.68
+        },
+        {
+            "pathway": "LH2",
+            "threshold_eur_per_kg": 30.0,
+            "count_above": 1001,
+            "probability_above": 0.1001,
+            "probability_above_pct": 10.01,
+            "count_at_or_below": 8999,
+            "probability_at_or_below": 0.8999,
+            "probability_at_or_below_pct": 89.99000000000001
+        },
+        {
+            "pathway": "CGH2",
+            "threshold_eur_per_kg": 35.0,
+            "count_above": 65,
+            "probability_above": 0.0065,
+            "probability_above_pct": 0.65,
+            "count_at_or_below": 9935,
+            "probability_at_or_below": 0.9935,
+            "probability_at_or_below_pct": 99.35000000000001
+        },
+        {
+            "pathway": "LH2",
+            "threshold_eur_per_kg": 35.0,
+            "count_above": 36,
+            "probability_above": 0.0036,
+            "probability_above_pct": 0.36,
+            "count_at_or_below": 9964,
+            "probability_at_or_below": 0.9964,
+            "probability_at_or_below_pct": 99.64
+        }
+    ],
+    "input_sampling_statistics": [
+        {
+            "parameter_key": "electricity_price_eur_per_kwh",
+            "parameter_label": "Electricity price",
+            "distribution": "triangular",
+            "unit": "EUR/kWh",
+            "low": 0.05,
+            "mode": 0.15,
+            "high": 0.25,
+            "theoretical_mean": 0.15,
+            "sampled_mean": 0.14962861069366973,
+            "relative_mean_error_pct": 0.2475928708868443,
+            "theoretical_standard_deviation": 0.0408248290463863,
+            "sampled_standard_deviation": 0.04077838951242539,
+            "sampled_minimum": 0.052507666820321076,
+            "sampled_maximum": 0.24932206811100535,
+            "mean_validation_passed": true,
+            "bounds_validation_passed": true
+        },
+        {
+            "parameter_key": "electrolyser_capex_eur_per_kw",
+            "parameter_label": "Electrolyser CAPEX",
+            "distribution": "triangular",
+            "unit": "EUR/kW",
+            "low": 1540.0,
+            "mode": 2200.0,
+            "high": 3080.0,
+            "theoretical_mean": 2273.3333333333335,
+            "sampled_mean": 2276.30745456176,
+            "relative_mean_error_pct": 0.13082644699823803,
+            "theoretical_standard_deviation": 315.4185931248963,
+            "sampled_standard_deviation": 315.9581826261657,
+            "sampled_minimum": 1543.6584860980029,
+            "sampled_maximum": 3071.5456107484897,
+            "mean_validation_passed": true,
+            "bounds_validation_passed": true
+        },
+        {
+            "parameter_key": "cgh2_storage_capex_eur_per_kg",
+            "parameter_label": "CGH2 storage CAPEX",
+            "distribution": "triangular",
+            "unit": "EUR/kg H2",
+            "low": 700.0,
+            "mode": 1000.0,
+            "high": 1300.0,
+            "theoretical_mean": 1000.0,
+            "sampled_mean": 1000.8209771090576,
+            "relative_mean_error_pct": 0.0820977109057594,
+            "theoretical_standard_deviation": 122.47448713915891,
+            "sampled_standard_deviation": 122.41594137020057,
+            "sampled_minimum": 702.9150933535417,
+            "sampled_maximum": 1298.2245900763555,
+            "mean_validation_passed": true,
+            "bounds_validation_passed": true
+        },
+        {
+            "parameter_key": "lh2_tank_capex_eur_per_kg",
+            "parameter_label": "LH2 tank CAPEX",
+            "distribution": "triangular",
+            "unit": "EUR/kg H2",
+            "low": 420.0,
+            "mode": 600.0,
+            "high": 780.0,
+            "theoretical_mean": 600.0,
+            "sampled_mean": 600.3683488120163,
+            "relative_mean_error_pct": 0.061391468669379876,
+            "theoretical_standard_deviation": 73.48469228349535,
+            "sampled_standard_deviation": 73.7244423125122,
+            "sampled_minimum": 421.3340619255293,
+            "sampled_maximum": 777.5737832509412,
+            "mean_validation_passed": true,
+            "bounds_validation_passed": true
+        },
+        {
+            "parameter_key": "liquefaction_energy_kwh_per_kg",
+            "parameter_label": "Liquefaction energy",
+            "distribution": "triangular",
+            "unit": "kWh/kg H2",
+            "low": 8.0,
+            "mode": 11.0,
+            "high": 14.0,
+            "theoretical_mean": 11.0,
+            "sampled_mean": 10.99963441177496,
+            "relative_mean_error_pct": 0.003323529318551137,
+            "theoretical_standard_deviation": 1.224744871391589,
+            "sampled_standard_deviation": 1.2206210397822521,
+            "sampled_minimum": 8.05670441252139,
+            "sampled_maximum": 13.989379232237246,
+            "mean_validation_passed": true,
+            "bounds_validation_passed": true
+        },
+        {
+            "parameter_key": "truck_delivery_price_eur_per_kg",
+            "parameter_label": "Truck delivery price",
+            "distribution": "triangular",
+            "unit": "EUR/kg H2",
+            "low": 0.3,
+            "mode": 0.5,
+            "high": 0.8,
+            "theoretical_mean": 0.5333333333333333,
+            "sampled_mean": 0.5332103200013818,
+            "relative_mean_error_pct": 0.023064999740911307,
+            "theoretical_standard_deviation": 0.10274023338281629,
+            "sampled_standard_deviation": 0.10291048815313034,
+            "sampled_minimum": 0.3023944324374097,
+            "sampled_maximum": 0.7959655366527361,
+            "mean_validation_passed": true,
+            "bounds_validation_passed": true
+        },
+        {
+            "parameter_key": "discount_rate",
+            "parameter_label": "Discount rate",
+            "distribution": "triangular",
+            "unit": "fraction",
+            "low": 0.04,
+            "mode": 0.07,
+            "high": 0.1,
+            "theoretical_mean": 0.07,
+            "sampled_mean": 0.07003585647150547,
+            "relative_mean_error_pct": 0.05122353072208635,
+            "theoretical_standard_deviation": 0.01224744871391589,
+            "sampled_standard_deviation": 0.012176576162019241,
+            "sampled_minimum": 0.040154622602997965,
+            "sampled_maximum": 0.09970611582185307,
+            "mean_validation_passed": true,
+            "bounds_validation_passed": true
+        },
+        {
+            "parameter_key": "annual_h2_throughput_kg",
+            "parameter_label": "Annual H2 throughput",
+            "distribution": "triangular",
+            "unit": "kg H2/year",
+            "low": 7665.0,
+            "mode": 10950.0,
+            "high": 13900.0,
+            "theoretical_mean": 10838.333333333334,
+            "sampled_mean": 10859.228030519676,
+            "relative_mean_error_pct": 0.19278515011234004,
+            "theoretical_standard_deviation": 1273.3262434357591,
+            "sampled_standard_deviation": 1266.5399400102576,
+            "sampled_minimum": 7721.681280569962,
+            "sampled_maximum": 13860.551211600296,
+            "mean_validation_passed": true,
+            "bounds_validation_passed": true
+        }
+    ],
+    "rank_correlations": [
+        {
+            "parameter_key": "electricity_price_eur_per_kwh",
+            "parameter_label": "Electricity price",
+            "cgh2_spearman_rho": 0.6356122360401227,
+            "lh2_spearman_rho": 0.7328914730489154,
+            "gap_spearman_rho": 0.3162524141225243,
+            "cgh2_absolute_rank": 1,
+            "lh2_absolute_rank": 1,
+            "gap_absolute_rank": 3
+        },
+        {
+            "parameter_key": "electrolyser_capex_eur_per_kw",
+            "parameter_label": "Electrolyser CAPEX",
+            "cgh2_spearman_rho": 0.11751335506713327,
+            "lh2_spearman_rho": 0.11737990041379928,
+            "gap_spearman_rho": 0.0037564290255642074,
+            "cgh2_absolute_rank": 5,
+            "lh2_absolute_rank": 5,
+            "gap_absolute_rank": 8
+        },
+        {
+            "parameter_key": "cgh2_storage_capex_eur_per_kg",
+            "parameter_label": "CGH2 storage CAPEX",
+            "cgh2_spearman_rho": 0.2112195042721947,
+            "lh2_spearman_rho": 0.0006160220941603701,
+            "gap_spearman_rho": -0.7235708073597065,
+            "cgh2_absolute_rank": 4,
+            "lh2_absolute_rank": 8,
+            "gap_absolute_rank": 1
+        },
+        {
+            "parameter_key": "lh2_tank_capex_eur_per_kg",
+            "parameter_label": "LH2 tank CAPEX",
+            "cgh2_spearman_rho": 0.026675247230752513,
+            "lh2_spearman_rho": 0.17007613924476167,
+            "gap_spearman_rho": 0.482262051202619,
+            "cgh2_absolute_rank": 6,
+            "lh2_absolute_rank": 4,
+            "gap_absolute_rank": 2
+        },
+        {
+            "parameter_key": "liquefaction_energy_kwh_per_kg",
+            "parameter_label": "Liquefaction energy",
+            "cgh2_spearman_rho": 0.009020410014204113,
+            "lh2_spearman_rho": 0.056802616924025946,
+            "gap_spearman_rho": 0.15575810981758106,
+            "cgh2_absolute_rank": 8,
+            "lh2_absolute_rank": 6,
+            "gap_absolute_rank": 5
+        },
+        {
+            "parameter_key": "truck_delivery_price_eur_per_kg",
+            "parameter_label": "Truck delivery price",
+            "cgh2_spearman_rho": -0.0171703719637037,
+            "lh2_spearman_rho": 0.010038652624386508,
+            "gap_spearman_rho": 0.08616623682966183,
+            "cgh2_absolute_rank": 7,
+            "lh2_absolute_rank": 7,
+            "gap_absolute_rank": 7
+        },
+        {
+            "parameter_key": "discount_rate",
+            "parameter_label": "Discount rate",
+            "cgh2_spearman_rho": 0.39887272747672614,
+            "lh2_spearman_rho": 0.35311691544316764,
+            "gap_spearman_rho": -0.14098300356582977,
+            "cgh2_absolute_rank": 3,
+            "lh2_absolute_rank": 3,
+            "gap_absolute_rank": 6
+        },
+        {
+            "parameter_key": "annual_h2_throughput_kg",
+            "parameter_label": "Annual H2 throughput",
+            "cgh2_spearman_rho": -0.5630446446744438,
+            "lh2_spearman_rho": -0.49436870741968697,
+            "gap_spearman_rho": 0.21391161541511605,
+            "cgh2_absolute_rank": 2,
+            "lh2_absolute_rank": 2,
+            "gap_absolute_rank": 4
+        }
+    ],
+    "convergence": {
+        "validation": {
+            "comparison_checkpoint": 9000,
+            "final_checkpoint": 10000,
+            "cgh2_running_mean_change_pct": 0.014585709318223214,
+            "lh2_running_mean_change_pct": 0.008981434908811096,
+            "cgh2_probability_change": 0.0004888888888889276,
+            "lh2_probability_change": 0.000488888888888872,
+            "mean_stability_passed": true,
+            "probability_stability_passed": true
+        },
+        "final_values": {
+            "simulation_count": 10000.0,
+            "running_mean_cgh2_lcob": 25.6562856376729,
+            "running_mean_lh2_lcob": 25.38855093086409,
+            "running_probability_cgh2_cheaper": 0.4124,
+            "running_probability_lh2_cheaper": 0.5876
+        }
+    },
+    "conditional_statistics": {
+        "cgh2_mathematically_cheaper": {
+            "simulation_count": 4124,
+            "probability": 0.4124,
+            "input_means": {
+                "electricity_price_eur_per_kwh": 0.1621976522168594,
+                "electrolyser_capex_eur_per_kw": 2277.15042486758,
+                "cgh2_storage_capex_eur_per_kg": 912.590055582342,
+                "lh2_tank_capex_eur_per_kg": 634.5174813429994,
+                "liquefaction_energy_kwh_per_kg": 11.175671045279318,
+                "truck_delivery_price_eur_per_kg": 0.5414411308292058,
+                "discount_rate": 0.06850714594478148,
+                "annual_h2_throughput_kg": 11094.47825141679
+            },
+            "input_medians": {
+                "electricity_price_eur_per_kwh": 0.16218006189311235,
+                "electrolyser_capex_eur_per_kw": 2266.9234031317974,
+                "cgh2_storage_capex_eur_per_kg": 910.4382182559004,
+                "lh2_tank_capex_eur_per_kg": 635.2132792680636,
+                "liquefaction_energy_kwh_per_kg": 11.209333932584414,
+                "truck_delivery_price_eur_per_kg": 0.5351776585703558,
+                "discount_rate": 0.06853869777504695,
+                "annual_h2_throughput_kg": 11101.486560089561
+            },
+            "input_standard_deviations": {
+                "electricity_price_eur_per_kwh": 0.03966803379644284,
+                "electrolyser_capex_eur_per_kw": 312.56662950052703,
+                "cgh2_storage_capex_eur_per_kg": 96.85369346251271,
+                "lh2_tank_capex_eur_per_kg": 67.21657954647947,
+                "liquefaction_energy_kwh_per_kg": 1.2068604719448621,
+                "truck_delivery_price_eur_per_kg": 0.10304986596397513,
+                "discount_rate": 0.012027792140119746,
+                "annual_h2_throughput_kg": 1222.9485287762748
+            },
+            "input_p25": {
+                "electricity_price_eur_per_kwh": 0.13504860524535575,
+                "electrolyser_capex_eur_per_kw": 2054.010513470601,
+                "cgh2_storage_capex_eur_per_kg": 841.6159225869276,
+                "lh2_tank_capex_eur_per_kg": 589.9148631176107,
+                "liquefaction_energy_kwh_per_kg": 10.341363431945576,
+                "truck_delivery_price_eur_per_kg": 0.4662295299346553,
+                "discount_rate": 0.059682714403786793,
+                "annual_h2_throughput_kg": 10248.371692786124
+            },
+            "input_p75": {
+                "electricity_price_eur_per_kwh": 0.19139097708327607,
+                "electrolyser_capex_eur_per_kw": 2496.2912635010034,
+                "cgh2_storage_capex_eur_per_kg": 978.3716346941866,
+                "lh2_tank_capex_eur_per_kg": 685.4716518660565,
+                "liquefaction_energy_kwh_per_kg": 12.056290835200224,
+                "truck_delivery_price_eur_per_kg": 0.6160595093543947,
+                "discount_rate": 0.07665497622464217,
+                "annual_h2_throughput_kg": 11967.41215146842
+            }
+        },
+        "lh2_mathematically_cheaper": {
+            "simulation_count": 5876,
+            "probability": 0.5876,
+            "input_means": {
+                "electricity_price_eur_per_kwh": 0.14080717991735345,
+                "electrolyser_capex_eur_per_kw": 2275.7158259808875,
+                "cgh2_storage_capex_eur_per_kg": 1062.744789290163,
+                "lh2_tank_capex_eur_per_kg": 576.4011904461593,
+                "liquefaction_energy_kwh_per_kg": 10.87608521562588,
+                "truck_delivery_price_eur_per_kg": 0.5274336243148698,
+                "discount_rate": 0.07110876358726614,
+                "annual_h2_throughput_kg": 10694.120489508838
+            },
+            "input_medians": {
+                "electricity_price_eur_per_kwh": 0.1409869291288653,
+                "electrolyser_capex_eur_per_kw": 2259.597187948062,
+                "cgh2_storage_capex_eur_per_kg": 1061.6296763805071,
+                "lh2_tank_capex_eur_per_kg": 576.3555182493935,
+                "liquefaction_energy_kwh_per_kg": 10.861642014485193,
+                "truck_delivery_price_eur_per_kg": 0.5180150142842569,
+                "discount_rate": 0.07116835807767982,
+                "annual_h2_throughput_kg": 10717.935529623357
+            },
+            "input_standard_deviations": {
+                "electricity_price_eur_per_kwh": 0.039206121340451934,
+                "electrolyser_capex_eur_per_kw": 318.3421100772816,
+                "cgh2_storage_capex_eur_per_kg": 98.0918553500573,
+                "lh2_tank_capex_eur_per_kg": 68.46017668679659,
+                "liquefaction_energy_kwh_per_kg": 1.2151508562912148,
+                "truck_delivery_price_eur_per_kg": 0.10242702099116459,
+                "discount_rate": 0.012166748440957125,
+                "annual_h2_throughput_kg": 1270.606664959413
+            },
+            "input_p25": {
+                "electricity_price_eur_per_kwh": 0.11164214112206558,
+                "electrolyser_capex_eur_per_kw": 2037.3034243909524,
+                "cgh2_storage_capex_eur_per_kg": 994.2931725989044,
+                "lh2_tank_capex_eur_per_kg": 524.7397420442496,
+                "liquefaction_energy_kwh_per_kg": 10.006585309410342,
+                "truck_delivery_price_eur_per_kg": 0.4526361439418199,
+                "discount_rate": 0.06261135026812806,
+                "annual_h2_throughput_kg": 9787.744371231387
+            },
+            "input_p75": {
+                "electricity_price_eur_per_kwh": 0.16785714819658246,
+                "electrolyser_capex_eur_per_kw": 2503.3140414834397,
+                "cgh2_storage_capex_eur_per_kg": 1132.395166925872,
+                "lh2_tank_capex_eur_per_kg": 623.9177919796035,
+                "liquefaction_energy_kwh_per_kg": 11.731609109390218,
+                "truck_delivery_price_eur_per_kg": 0.5992691011867667,
+                "discount_rate": 0.07981976121455317,
+                "annual_h2_throughput_kg": 11573.68437530679
+            }
+        },
+        "cgh2_clearly_cheaper": {
+            "simulation_count": 3206,
+            "probability": 0.3206,
+            "input_means": {
+                "electricity_price_eur_per_kwh": 0.16480494774891874,
+                "electrolyser_capex_eur_per_kw": 2279.952612282512,
+                "cgh2_storage_capex_eur_per_kg": 895.993215190283,
+                "lh2_tank_capex_eur_per_kg": 641.1891432817428,
+                "liquefaction_energy_kwh_per_kg": 11.210342358096936,
+                "truck_delivery_price_eur_per_kg": 0.5435420435613195,
+                "discount_rate": 0.06856926169027934,
+                "annual_h2_throughput_kg": 11091.589355841885
+            },
+            "input_medians": {
+                "electricity_price_eur_per_kwh": 0.16505566021635512,
+                "electrolyser_capex_eur_per_kw": 2272.341374106023,
+                "cgh2_storage_capex_eur_per_kg": 893.5587663791518,
+                "lh2_tank_capex_eur_per_kg": 642.4513076555315,
+                "liquefaction_energy_kwh_per_kg": 11.261329950027362,
+                "truck_delivery_price_eur_per_kg": 0.5376010843602455,
+                "discount_rate": 0.06854141153795781,
+                "annual_h2_throughput_kg": 11100.82097424633
+            },
+            "input_standard_deviations": {
+                "electricity_price_eur_per_kwh": 0.039510444436042624,
+                "electrolyser_capex_eur_per_kw": 312.4080464951996,
+                "cgh2_storage_capex_eur_per_kg": 90.56399974241678,
+                "lh2_tank_capex_eur_per_kg": 65.0746011590088,
+                "liquefaction_energy_kwh_per_kg": 1.2173920045546331,
+                "truck_delivery_price_eur_per_kg": 0.10323845431428029,
+                "discount_rate": 0.011912569018072047,
+                "annual_h2_throughput_kg": 1212.2378573851076
+            },
+            "input_p25": {
+                "electricity_price_eur_per_kwh": 0.13763560374789002,
+                "electrolyser_capex_eur_per_kw": 2060.9961095541566,
+                "cgh2_storage_capex_eur_per_kg": 827.4107921262079,
+                "lh2_tank_capex_eur_per_kg": 598.0070180727319,
+                "liquefaction_energy_kwh_per_kg": 10.380138308412626,
+                "truck_delivery_price_eur_per_kg": 0.46817513211928796,
+                "discount_rate": 0.05991478481337631,
+                "annual_h2_throughput_kg": 10266.125559985747
+            },
+            "input_p75": {
+                "electricity_price_eur_per_kwh": 0.19487283204632505,
+                "electrolyser_capex_eur_per_kw": 2501.580488551059,
+                "cgh2_storage_capex_eur_per_kg": 957.0022272824426,
+                "lh2_tank_capex_eur_per_kg": 691.741581436502,
+                "liquefaction_energy_kwh_per_kg": 12.091227721632679,
+                "truck_delivery_price_eur_per_kg": 0.6194897455730335,
+                "discount_rate": 0.07669655090742562,
+                "annual_h2_throughput_kg": 11956.00600742039
+            }
+        },
+        "lh2_clearly_cheaper": {
+            "simulation_count": 4919,
+            "probability": 0.4919,
+            "input_means": {
+                "electricity_price_eur_per_kwh": 0.13902882072314598,
+                "electrolyser_capex_eur_per_kw": 2274.5702509086573,
+                "cgh2_storage_capex_eur_per_kg": 1075.4640362033126,
+                "lh2_tank_capex_eur_per_kg": 570.7675088863018,
+                "liquefaction_energy_kwh_per_kg": 10.84348158311727,
+                "truck_delivery_price_eur_per_kg": 0.5257135446556129,
+                "discount_rate": 0.07145405755638747,
+                "annual_h2_throughput_kg": 10623.444406257227
+            },
+            "input_medians": {
+                "electricity_price_eur_per_kwh": 0.13900100502619672,
+                "electrolyser_capex_eur_per_kw": 2257.458411772159,
+                "cgh2_storage_capex_eur_per_kg": 1075.962040066454,
+                "lh2_tank_capex_eur_per_kg": 569.7013283151431,
+                "liquefaction_energy_kwh_per_kg": 10.824645534644477,
+                "truck_delivery_price_eur_per_kg": 0.5160696033312513,
+                "discount_rate": 0.07154800623726057,
+                "annual_h2_throughput_kg": 10645.63519132326
+            },
+            "input_standard_deviations": {
+                "electricity_price_eur_per_kwh": 0.03908889267013762,
+                "electrolyser_capex_eur_per_kw": 317.6185661262678,
+                "cgh2_storage_capex_eur_per_kg": 95.09896783102508,
+                "lh2_tank_capex_eur_per_kg": 67.60939804338177,
+                "liquefaction_energy_kwh_per_kg": 1.2099241491990684,
+                "truck_delivery_price_eur_per_kg": 0.10192209668510893,
+                "discount_rate": 0.012128061200336656,
+                "annual_h2_throughput_kg": 1265.3258382093545
+            },
+            "input_p25": {
+                "electricity_price_eur_per_kwh": 0.10919171944541065,
+                "electrolyser_capex_eur_per_kw": 2034.807449407408,
+                "cgh2_storage_capex_eur_per_kg": 1006.585483572598,
+                "lh2_tank_capex_eur_per_kg": 519.0963274424143,
+                "liquefaction_energy_kwh_per_kg": 9.96234412499678,
+                "truck_delivery_price_eur_per_kg": 0.45176287791425773,
+                "discount_rate": 0.06299878795563194,
+                "annual_h2_throughput_kg": 9695.852693880775
+            },
+            "input_p75": {
+                "electricity_price_eur_per_kwh": 0.1662778824781571,
+                "electrolyser_capex_eur_per_kw": 2503.2941282280954,
+                "cgh2_storage_capex_eur_per_kg": 1143.4975978966863,
+                "lh2_tank_capex_eur_per_kg": 617.0616444590889,
+                "liquefaction_energy_kwh_per_kg": 11.700679835385017,
+                "truck_delivery_price_eur_per_kg": 0.5970584059439523,
+                "discount_rate": 0.08018109655475139,
+                "annual_h2_throughput_kg": 11489.951016284038
+            }
+        },
+        "practical_tie": {
+            "simulation_count": 1875,
+            "probability": 0.1875,
+            "input_means": {
+                "electricity_price_eur_per_kwh": 0.15148729350213788,
+                "electrolyser_capex_eur_per_kw": 2274.6322167574285,
+                "cgh2_storage_capex_eur_per_kg": 984.2388955234311,
+                "lh2_tank_capex_eur_per_kg": 608.2270498918272,
+                "liquefaction_energy_kwh_per_kg": 11.049013658846373,
+                "truck_delivery_price_eur_per_kg": 0.5352119905041434,
+                "discount_rate": 0.0688229347286129,
+                "annual_h2_throughput_kg": 11080.491624527132
+            },
+            "input_medians": {
+                "electricity_price_eur_per_kwh": 0.1505497297387034,
+                "electrolyser_capex_eur_per_kw": 2257.444119739644,
+                "cgh2_storage_capex_eur_per_kg": 984.996226853279,
+                "lh2_tank_capex_eur_per_kg": 608.5817287440701,
+                "liquefaction_energy_kwh_per_kg": 11.030859214329384,
+                "truck_delivery_price_eur_per_kg": 0.5272369373293948,
+                "discount_rate": 0.06911895752350321,
+                "annual_h2_throughput_kg": 11082.699687459719
+            },
+            "input_standard_deviations": {
+                "electricity_price_eur_per_kwh": 0.038735900935163575,
+                "electrolyser_capex_eur_per_kw": 317.73746749297555,
+                "cgh2_storage_capex_eur_per_kg": 92.18328214455822,
+                "lh2_tank_capex_eur_per_kg": 67.45405518811461,
+                "liquefaction_energy_kwh_per_kg": 1.1961613099036255,
+                "truck_delivery_price_eur_per_kg": 0.10336055129729765,
+                "discount_rate": 0.012327501678859298,
+                "annual_h2_throughput_kg": 1247.7291104130995
+            },
+            "input_p25": {
+                "electricity_price_eur_per_kwh": 0.12498405135298137,
+                "electrolyser_capex_eur_per_kw": 2043.1649401037137,
+                "cgh2_storage_capex_eur_per_kg": 920.2025685596975,
+                "lh2_tank_capex_eur_per_kg": 564.813162323863,
+                "liquefaction_energy_kwh_per_kg": 10.205735362976045,
+                "truck_delivery_price_eur_per_kg": 0.4605316833527235,
+                "discount_rate": 0.05964852908521122,
+                "annual_h2_throughput_kg": 10208.874776762463
+            },
+            "input_p75": {
+                "electricity_price_eur_per_kwh": 0.17887328101116237,
+                "electrolyser_capex_eur_per_kw": 2482.9826396079416,
+                "cgh2_storage_capex_eur_per_kg": 1046.0399962297624,
+                "lh2_tank_capex_eur_per_kg": 656.1337635101065,
+                "liquefaction_energy_kwh_per_kg": 11.887820100536466,
+                "truck_delivery_price_eur_per_kg": 0.6083720142557049,
+                "discount_rate": 0.07741858566213344,
+                "annual_h2_throughput_kg": 11999.354537939907
+            }
+        }
+    },
+    "conditional_means_when_cgh2_wins": {
+        "electricity_price_eur_per_kwh": 0.1621976522168594,
+        "electrolyser_capex_eur_per_kw": 2277.15042486758,
+        "cgh2_storage_capex_eur_per_kg": 912.590055582342,
+        "lh2_tank_capex_eur_per_kg": 634.5174813429994,
+        "liquefaction_energy_kwh_per_kg": 11.175671045279318,
+        "truck_delivery_price_eur_per_kg": 0.5414411308292058,
+        "discount_rate": 0.06850714594478148,
+        "annual_h2_throughput_kg": 11094.47825141679
+    },
+    "conditional_means_when_lh2_wins": {
+        "electricity_price_eur_per_kwh": 0.14080717991735345,
+        "electrolyser_capex_eur_per_kw": 2275.7158259808875,
+        "cgh2_storage_capex_eur_per_kg": 1062.744789290163,
+        "lh2_tank_capex_eur_per_kg": 576.4011904461593,
+        "liquefaction_energy_kwh_per_kg": 10.87608521562588,
+        "truck_delivery_price_eur_per_kg": 0.5274336243148698,
+        "discount_rate": 0.07110876358726614,
+        "annual_h2_throughput_kg": 10694.120489508838
+    },
+    "median_el_price_when_cgh2_wins": 0.16218006189311235,
+    "break_even_consistency": {
+        "interpretation": "The deterministic value changes electricity price only; Monte Carlo varies all eight inputs simultaneously.",
+        "deterministic_electricity_break_even_eur_per_kwh": 0.18086964746378364,
+        "median_electricity_price_when_cgh2_mathematically_cheaper": 0.16218006189311235,
+        "median_electricity_price_when_cgh2_clearly_cheaper": 0.16505566021635512,
+        "median_electricity_price_when_lh2_mathematically_cheaper": 0.1409869291288653,
+        "difference_cgh2_median_minus_deterministic": -0.018689585570671297
+    },
+    "decision_boundary": {
+        "description": "Other six uncertain inputs are held at deterministic base values.",
+        "rows": [
+            {
+                "electricity_price_eur_per_kwh": 0.05,
+                "status": "outside tested throughput range",
+                "break_even_throughput_kg_per_year": null,
+                "gap_eur_per_kg": null
+            },
+            {
+                "electricity_price_eur_per_kwh": 0.055,
+                "status": "outside tested throughput range",
+                "break_even_throughput_kg_per_year": null,
+                "gap_eur_per_kg": null
+            },
+            {
+                "electricity_price_eur_per_kwh": 0.060000000000000005,
+                "status": "outside tested throughput range",
+                "break_even_throughput_kg_per_year": null,
+                "gap_eur_per_kg": null
+            },
+            {
+                "electricity_price_eur_per_kwh": 0.065,
+                "status": "outside tested throughput range",
+                "break_even_throughput_kg_per_year": null,
+                "gap_eur_per_kg": null
+            },
+            {
+                "electricity_price_eur_per_kwh": 0.07,
+                "status": "outside tested throughput range",
+                "break_even_throughput_kg_per_year": null,
+                "gap_eur_per_kg": null
+            },
+            {
+                "electricity_price_eur_per_kwh": 0.07500000000000001,
+                "status": "outside tested throughput range",
+                "break_even_throughput_kg_per_year": null,
+                "gap_eur_per_kg": null
+            },
+            {
+                "electricity_price_eur_per_kwh": 0.08,
+                "status": "outside tested throughput range",
+                "break_even_throughput_kg_per_year": null,
+                "gap_eur_per_kg": null
+            },
+            {
+                "electricity_price_eur_per_kwh": 0.085,
+                "status": "outside tested throughput range",
+                "break_even_throughput_kg_per_year": null,
+                "gap_eur_per_kg": null
+            },
+            {
+                "electricity_price_eur_per_kwh": 0.09,
+                "status": "outside tested throughput range",
+                "break_even_throughput_kg_per_year": null,
+                "gap_eur_per_kg": null
+            },
+            {
+                "electricity_price_eur_per_kwh": 0.095,
+                "status": "outside tested throughput range",
+                "break_even_throughput_kg_per_year": null,
+                "gap_eur_per_kg": null
+            },
+            {
+                "electricity_price_eur_per_kwh": 0.1,
+                "status": "outside tested throughput range",
+                "break_even_throughput_kg_per_year": null,
+                "gap_eur_per_kg": null
+            },
+            {
+                "electricity_price_eur_per_kwh": 0.10500000000000001,
+                "status": "outside tested throughput range",
+                "break_even_throughput_kg_per_year": null,
+                "gap_eur_per_kg": null
+            },
+            {
+                "electricity_price_eur_per_kwh": 0.11,
+                "status": "outside tested throughput range",
+                "break_even_throughput_kg_per_year": null,
+                "gap_eur_per_kg": null
+            },
+            {
+                "electricity_price_eur_per_kwh": 0.115,
+                "status": "outside tested throughput range",
+                "break_even_throughput_kg_per_year": null,
+                "gap_eur_per_kg": null
+            },
+            {
+                "electricity_price_eur_per_kwh": 0.12000000000000001,
+                "status": "outside tested throughput range",
+                "break_even_throughput_kg_per_year": null,
+                "gap_eur_per_kg": null
+            },
+            {
+                "electricity_price_eur_per_kwh": 0.125,
+                "status": "outside tested throughput range",
+                "break_even_throughput_kg_per_year": null,
+                "gap_eur_per_kg": null
+            },
+            {
+                "electricity_price_eur_per_kwh": 0.13,
+                "status": "found",
+                "break_even_throughput_kg_per_year": 13843.62446308136,
+                "gap_eur_per_kg": 3.937550729915529e-08
+            },
+            {
+                "electricity_price_eur_per_kwh": 0.135,
+                "status": "found",
+                "break_even_throughput_kg_per_year": 13493.15188407898,
+                "gap_eur_per_kg": -8.531740647299557e-08
+            },
+            {
+                "electricity_price_eur_per_kwh": 0.14,
+                "status": "found",
+                "break_even_throughput_kg_per_year": 13159.98857498169,
+                "gap_eur_per_kg": 2.7615890019205835e-08
+            },
+            {
+                "electricity_price_eur_per_kwh": 0.14500000000000002,
+                "status": "found",
+                "break_even_throughput_kg_per_year": 12842.87989616394,
+                "gap_eur_per_kg": -3.8964262927265736e-08
+            },
+            {
+                "electricity_price_eur_per_kwh": 0.15000000000000002,
+                "status": "found",
+                "break_even_throughput_kg_per_year": 12540.694590806961,
+                "gap_eur_per_kg": -2.580987157330128e-08
+            },
+            {
+                "electricity_price_eur_per_kwh": 0.155,
+                "status": "found",
+                "break_even_throughput_kg_per_year": 12252.402486801147,
+                "gap_eur_per_kg": -6.537587893262753e-08
+            },
+            {
+                "electricity_price_eur_per_kwh": 0.16,
+                "status": "found",
+                "break_even_throughput_kg_per_year": 11977.0685505867,
+                "gap_eur_per_kg": 7.447555105954962e-08
+            },
+            {
+                "electricity_price_eur_per_kwh": 0.165,
+                "status": "found",
+                "break_even_throughput_kg_per_year": 11713.835791945457,
+                "gap_eur_per_kg": 1.1349960971074324e-09
+            },
+            {
+                "electricity_price_eur_per_kwh": 0.16999999999999998,
+                "status": "found",
+                "break_even_throughput_kg_per_year": 11461.925264000893,
+                "gap_eur_per_kg": -1.1952952405636097e-08
+            },
+            {
+                "electricity_price_eur_per_kwh": 0.175,
+                "status": "found",
+                "break_even_throughput_kg_per_year": 11220.62194108963,
+                "gap_eur_per_kg": 4.991031232748355e-08
+            },
+            {
+                "electricity_price_eur_per_kwh": 0.18,
+                "status": "found",
+                "break_even_throughput_kg_per_year": 10989.268772602081,
+                "gap_eur_per_kg": 2.6462409152827604e-08
+            },
+            {
+                "electricity_price_eur_per_kwh": 0.185,
+                "status": "found",
+                "break_even_throughput_kg_per_year": 10767.262966632843,
+                "gap_eur_per_kg": -4.21752943680076e-08
+            },
+            {
+                "electricity_price_eur_per_kwh": 0.19,
+                "status": "found",
+                "break_even_throughput_kg_per_year": 10554.050043821335,
+                "gap_eur_per_kg": -3.74514641521273e-09
+            },
+            {
+                "electricity_price_eur_per_kwh": 0.195,
+                "status": "found",
+                "break_even_throughput_kg_per_year": 10349.117147922516,
+                "gap_eur_per_kg": 1.9004019691237772e-08
+            },
+            {
+                "electricity_price_eur_per_kwh": 0.2,
+                "status": "found",
+                "break_even_throughput_kg_per_year": 10151.990815997124,
+                "gap_eur_per_kg": -4.082466276145169e-08
+            },
+            {
+                "electricity_price_eur_per_kwh": 0.20500000000000002,
+                "status": "found",
+                "break_even_throughput_kg_per_year": 9962.234005331993,
+                "gap_eur_per_kg": -3.579870622161252e-08
+            },
+            {
+                "electricity_price_eur_per_kwh": 0.21000000000000002,
+                "status": "found",
+                "break_even_throughput_kg_per_year": 9779.440890550613,
+                "gap_eur_per_kg": 1.3655956365710153e-09
+            },
+            {
+                "electricity_price_eur_per_kwh": 0.21500000000000002,
+                "status": "found",
+                "break_even_throughput_kg_per_year": 9603.234633803368,
+                "gap_eur_per_kg": -2.509592178512321e-08
+            },
+            {
+                "electricity_price_eur_per_kwh": 0.22000000000000003,
+                "status": "found",
+                "break_even_throughput_kg_per_year": 9433.265898227692,
+                "gap_eur_per_kg": -2.0994953331410215e-08
+            },
+            {
+                "electricity_price_eur_per_kwh": 0.22500000000000003,
+                "status": "found",
+                "break_even_throughput_kg_per_year": 9269.209131598473,
+                "gap_eur_per_kg": -1.3525315978313301e-08
+            },
+            {
+                "electricity_price_eur_per_kwh": 0.22999999999999998,
+                "status": "found",
+                "break_even_throughput_kg_per_year": 9110.761079788208,
+                "gap_eur_per_kg": -2.2099264640473848e-08
+            },
+            {
+                "electricity_price_eur_per_kwh": 0.235,
+                "status": "found",
+                "break_even_throughput_kg_per_year": 8957.639300227165,
+                "gap_eur_per_kg": 4.5379707103165856e-08
+            },
+            {
+                "electricity_price_eur_per_kwh": 0.24,
+                "status": "found",
+                "break_even_throughput_kg_per_year": 8809.5791888237,
+                "gap_eur_per_kg": 5.77675507429376e-08
+            },
+            {
+                "electricity_price_eur_per_kwh": 0.245,
+                "status": "found",
+                "break_even_throughput_kg_per_year": 8666.333979964256,
+                "gap_eur_per_kg": 5.33866497676172e-08
+            },
+            {
+                "electricity_price_eur_per_kwh": 0.25,
+                "status": "found",
+                "break_even_throughput_kg_per_year": 8527.672516703606,
+                "gap_eur_per_kg": 1.919791259297199e-08
+            }
+        ]
+    },
+    "technology_2030_monte_carlo": {
+        "scenario_description": "Storage-cost learning only; the other six distributions remain unchanged.",
+        "summary": {
+            "cgh2": {
+                "base_value": 25.15,
+                "mean": 21.24316387458148,
+                "median": 21.198042286984894,
+                "standard_deviation": 3.004540205167184,
+                "minimum": 12.52017706837948,
+                "p05": 16.390439579824605,
+                "p25": 19.087392705909807,
+                "p50": 21.198042286984894,
+                "p75": 23.253223070992576,
+                "p95": 26.324547425705404,
+                "maximum": 35.4233369917203,
+                "coefficient_of_variation_pct": 14.143562714602359,
+                "uncertainty_interval_90": {
+                    "lower": 16.390439579824605,
+                    "upper": 26.324547425705404
+                },
+                "p50_deviation_from_base_pct": -15.713549554732028
+            },
+            "lh2": {
+                "base_value": 24.9,
+                "mean": 22.874042420107106,
+                "median": 22.828290793419804,
+                "standard_deviation": 3.253737449392804,
+                "minimum": 13.305112677705464,
+                "p05": 17.611255647455632,
+                "p25": 20.55254168151387,
+                "p50": 22.828290793419804,
+                "p75": 25.084744267936237,
+                "p95": 28.337901599103244,
+                "maximum": 38.15904851019201,
+                "coefficient_of_variation_pct": 14.224584311047057,
+                "uncertainty_interval_90": {
+                    "lower": 17.611255647455632,
+                    "upper": 28.337901599103244
+                },
+                "p50_deviation_from_base_pct": -8.320117295502792
+            },
+            "pathway_difference": {
+                "base_value": -0.25,
+                "mean": 1.6308785455256292,
+                "median": 1.6227936700932517,
+                "standard_deviation": 0.5137536104678297,
+                "minimum": -0.07883172871599342,
+                "p05": 0.7958124425374715,
+                "p25": 1.2776498223231139,
+                "p50": 1.6227936700932517,
+                "p75": 1.9730539220945333,
+                "p95": 2.49728404872637,
+                "maximum": 3.578497415885405,
+                "coefficient_of_variation_pct": 31.501647494065715,
+                "uncertainty_interval_90": {
+                    "lower": 0.7958124425374715,
+                    "upper": 2.49728404872637
+                },
+                "p50_deviation_from_base_pct": -749.1174680373007
+            },
+            "lcoh": {
+                "base_value": null,
+                "mean": 17.36994985779474,
+                "median": 17.329655324840367,
+                "standard_deviation": 2.597797766993673,
+                "minimum": 9.797120939224726,
+                "p05": 13.134047878213059,
+                "p25": 15.510386629731482,
+                "p50": 17.329655324840367,
+                "p75": 19.14545629183831,
+                "p95": 21.74143271851359,
+                "maximum": 29.13824849571378,
+                "coefficient_of_variation_pct": 14.955701013885857,
+                "uncertainty_interval_90": {
+                    "lower": 13.134047878213059,
+                    "upper": 21.74143271851359
+                }
+            },
+            "cgh2_infrastructure_adder": {
+                "base_value": null,
+                "mean": 3.8732140167867373,
+                "median": 3.8241966462307904,
+                "standard_deviation": 0.5716173571566178,
+                "minimum": 2.372458807113084,
+                "p05": 3.0317251563651264,
+                "p25": 3.469806988287674,
+                "p50": 3.8241966462307904,
+                "p75": 4.2112040252145455,
+                "p95": 4.918528780121634,
+                "maximum": 6.285088496006519,
+                "coefficient_of_variation_pct": 14.75821771477627,
+                "uncertainty_interval_90": {
+                    "lower": 3.0317251563651264,
+                    "upper": 4.918528780121634
+                }
+            },
+            "lh2_infrastructure_adder": {
+                "base_value": null,
+                "mean": 5.504092562312366,
+                "median": 5.4677334952169545,
+                "standard_deviation": 0.7256807680637645,
+                "minimum": 3.3555870468677345,
+                "p05": 4.364194100883485,
+                "p25": 4.992885499744545,
+                "p50": 5.4677334952169545,
+                "p75": 5.992419276520465,
+                "p95": 6.753574982522607,
+                "maximum": 9.02080001447823,
+                "coefficient_of_variation_pct": 13.184385252396503,
+                "uncertainty_interval_90": {
+                    "lower": 4.364194100883485,
+                    "upper": 6.753574982522607
+                }
+            }
+        },
+        "pathway_probabilities": {
+            "number_of_runs": 10000,
+            "tie_tolerance_eur_per_kg": 0.25,
+            "mathematical": {
+                "cgh2_cheaper": {
+                    "simulation_count": 9997,
+                    "probability": 0.9997,
+                    "probability_pct": 99.97
+                },
+                "lh2_cheaper": {
+                    "simulation_count": 3,
+                    "probability": 0.0003,
+                    "probability_pct": 0.03
+                },
+                "exact_tie": {
+                    "simulation_count": 0,
+                    "probability": 0.0,
+                    "probability_pct": 0.0
+                }
+            },
+            "practical": {
+                "cgh2_clearly_cheaper": {
+                    "simulation_count": 9989,
+                    "probability": 0.9989,
+                    "probability_pct": 99.89
+                },
+                "lh2_clearly_cheaper": {
+                    "simulation_count": 0,
+                    "probability": 0.0,
+                    "probability_pct": 0.0
+                },
+                "practical_tie": {
+                    "simulation_count": 11,
+                    "probability": 0.0011,
+                    "probability_pct": 0.11
+                }
+            }
+        }
+    },
+    "validation": {
+        "checks": {
+            "base_cgh2_matches_validated_model": true,
+            "base_lh2_matches_validated_model": true,
+            "expected_number_of_base_runs": true,
+            "expected_number_of_2030_runs": true,
+            "all_outputs_are_finite": true,
+            "all_input_means_match_triangular_theory": true,
+            "all_input_bounds_are_respected": true,
+            "throughput_respects_physical_limit": true,
+            "cgh2_p50_is_close_to_base": true,
+            "lh2_p50_is_close_to_base": true,
+            "lcoh_is_positive": true,
+            "cgh2_infrastructure_adder_is_non_negative": true,
+            "lh2_infrastructure_adder_is_non_negative": true,
+            "running_means_are_stable": true,
+            "winner_probabilities_are_stable": true
+        },
+        "all_checks_passed": true
+    },
+    "output_paths": {
+        "samples_csv": "\\outputs\\monte_carlo_samples.csv",
+        "summary_csv": "\\outputs\\monte_carlo_summary.csv",
+        "percentiles_csv": "\\outputs\\monte_carlo_percentiles.csv",
+        "probabilities_csv": "\\outputs\\monte_carlo_pathway_probabilities.csv",
+        "thresholds_csv": "\\outputs\\monte_carlo_thresholds.csv",
+        "correlations_csv": "\\outputs\\monte_carlo_correlations.csv",
+        "input_statistics_csv": "\\outputs\\monte_carlo_input_statistics.csv",
+        "convergence_csv": "\\outputs\\monte_carlo_convergence.csv",
+        "decision_boundary_csv": "\\outputs\\monte_carlo_decision_boundary.csv",
+        "conditional_statistics_csv": "\\outputs\\monte_carlo_conditional_statistics.csv",
+        "lcoh_summary_csv": "\\outputs\\monte_carlo_lcoh_summary.csv",
+        "lcoh_percentiles_csv": "\\outputs\\monte_carlo_lcoh_percentiles.csv",
+        "samples_2030_csv": "\\outputs\\monte_carlo_2030_samples.csv",
+        "summary_2030_csv": "\\outputs\\monte_carlo_2030_summary.csv",
+        "percentiles_2030_csv": "\\outputs\\monte_carlo_2030_percentiles.csv",
+        "probabilities_2030_csv": "\\outputs\\monte_carlo_2030_pathway_probabilities.csv",
+        "lcob_distributions_figure": "\\outputs\\figures\\monte_carlo_lcob_distributions.png",
+        "ecdf_figure": "\\outputs\\figures\\monte_carlo_lcob_ecdf.png",
+        "pathway_difference_figure": "\\outputs\\figures\\monte_carlo_pathway_difference.png",
+        "pathway_probability_figure": "\\outputs\\figures\\monte_carlo_pathway_probability.png",
+        "threshold_figure": "\\outputs\\figures\\monte_carlo_threshold_exceedance.png",
+        "cgh2_correlation_figure": "\\outputs\\figures\\monte_carlo_cgh2_rank_correlation.png",
+        "lh2_correlation_figure": "\\outputs\\figures\\monte_carlo_lh2_rank_correlation.png",
+        "correlation_heatmap_figure": "\\outputs\\figures\\monte_carlo_correlation_heatmap.png",
+        "convergence_figure": "\\outputs\\figures\\monte_carlo_convergence.png",
+        "boxplot_figure": "\\outputs\\figures\\monte_carlo_lcob_boxplot.png",
+        "electricity_scatter_figure": "\\outputs\\figures\\mc_electricity_price_vs_lcob.png",
+        "throughput_scatter_figure": "\\outputs\\figures\\mc_throughput_vs_lcob.png",
+        "discount_scatter_figure": "\\outputs\\figures\\mc_discount_rate_vs_lcob.png",
+        "decision_map_figure": "\\outputs\\figures\\monte_carlo_2d_decision_map.png",
+        "conditional_inputs_figure": "\\outputs\\figures\\monte_carlo_conditional_inputs.png",
+        "lcoh_distribution_figure": "\\outputs\\figures\\monte_carlo_lcoh_distribution.png",
+        "lcoh_vs_lcob_figure": "\\outputs\\figures\\monte_carlo_lcoh_vs_lcob.png",
+        "scenario_2030_figure": "\\outputs\\figures\\monte_carlo_2030_scenario.png",
+        "base_vs_2030_figure": "\\outputs\\figures\\monte_carlo_base_vs_2030_probability.png",
+        "summary_json": "\\outputs\\monte_carlo_summary.json"
+    },
+    "export_validation": {
+        "all_checks_passed": true,
+        "checks": {
+            "samples_csv": true,
+            "summary_csv": true,
+            "percentiles_csv": true,
+            "probabilities_csv": true,
+            "thresholds_csv": true,
+            "correlations_csv": true,
+            "input_statistics_csv": true,
+            "convergence_csv": true,
+            "decision_boundary_csv": true,
+            "conditional_statistics_csv": true,
+            "lcoh_summary_csv": true,
+            "lcoh_percentiles_csv": true,
+            "samples_2030_csv": true,
+            "summary_2030_csv": true,
+            "percentiles_2030_csv": true,
+            "probabilities_2030_csv": true,
+            "lcob_distributions_figure": true,
+            "ecdf_figure": true,
+            "pathway_difference_figure": true,
+            "pathway_probability_figure": true,
+            "threshold_figure": true,
+            "cgh2_correlation_figure": true,
+            "lh2_correlation_figure": true,
+            "correlation_heatmap_figure": true,
+            "convergence_figure": true,
+            "boxplot_figure": true,
+            "electricity_scatter_figure": true,
+            "throughput_scatter_figure": true,
+            "discount_scatter_figure": true,
+            "decision_map_figure": true,
+            "conditional_inputs_figure": true,
+            "lcoh_distribution_figure": true,
+            "lcoh_vs_lcob_figure": true,
+            "scenario_2030_figure": true,
+            "base_vs_2030_figure": true,
+            "summary_json": true
+        }
+    }
+}

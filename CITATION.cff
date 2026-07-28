@@ -1,0 +1,28 @@
+cff-version: 1.2.0
+message: "Please cite this software using the metadata below."
+title: "Green Hydrogen Bunkering Hub for Short-Sea and Inland Ferries"
+type: software
+authors:
+  - family-names: "Batuwita Liyanage"
+    given-names: "Chanuka Najira Sanka Liyanarathne"
+    affiliation: "Technische Hochschule Rosenheim"
+version: 1.0.0
+date-released: 2026-07-28
+repository-code: "https://github.com/burg4987/h2-bunkering-thesis-code"
+url: "https://h2-bunkering-hamburg.streamlit.app/"
+license: MIT
+keywords:
+  - green hydrogen
+  - hydrogen bunkering
+  - techno-economic analysis
+  - short-sea ferries
+  - inland ferries
+  - CGH2
+  - LH2
+  - Python
+  - Streamlit
+abstract: >-
+  Python software for timetable-based hydrogen demand, PEM electrolyser
+  sizing, CGH2 and LH2 storage, pathway conditioning, levelised cost of
+  bunkering, deterministic sensitivity analysis and Monte Carlo uncertainty
+  analysis for HADAG Line 62 in Hamburg.

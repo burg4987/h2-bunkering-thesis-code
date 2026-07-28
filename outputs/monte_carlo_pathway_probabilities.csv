@@ -1,0 +1,7 @@
+definition,outcome,simulation_count,probability,probability_pct,tie_tolerance_eur_per_kg
+mathematical,cgh2_cheaper,4124,0.4124,41.24,0.0
+mathematical,lh2_cheaper,5876,0.5876,58.76,0.0
+mathematical,exact_tie,0,0.0,0.0,0.0
+practical,cgh2_clearly_cheaper,3206,0.3206,32.06,0.25
+practical,lh2_clearly_cheaper,4919,0.4919,49.19,0.25
+practical,practical_tie,1875,0.1875,18.75,0.25

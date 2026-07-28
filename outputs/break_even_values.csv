@@ -1,0 +1,9 @@
+parameter_key,parameter_label,unit,search_lower_bound,search_upper_bound,status,break_even_value,gap_eur_per_kg
+electricity_price_eur_per_kwh,Electricity price,EUR/kWh,0.001,0.6,found,0.1808696472406387,-2.7183197914837365e-09
+electrolyser_capex_eur_per_kw,Electrolyser CAPEX,EUR/kW,100.0,10000.0,not found within search bounds,,-0.24695718064342742
+cgh2_storage_capex_eur_per_kg,CGH2 storage CAPEX,EUR/kg H2,0.0,5000.0,found,959.8279111087322,-8.311161536767031e-09
+lh2_tank_capex_eur_per_kg,LH2 tank CAPEX,EUR/kg H2,0.0,5000.0,found,635.4157142341137,-3.656122515849347e-09
+liquefaction_energy_kwh_per_kg,Liquefaction energy,kWh/kg H2,0.0,40.0,found,12.646381139755249,-9.680139356760264e-09
+truck_delivery_price_eur_per_kg,Truck delivery price,EUR/kg H2,0.0,5.0,found,0.7469571828842163,2.2407888877751247e-09
+discount_rate,Discount rate,fraction,0.001,0.25,found,0.04908203194737435,5.389374280184711e-09
+annual_h2_throughput_kg,Annual H2 throughput,kg H2/year,1000.0,100000.0,found,12540.694835782051,7.398629264798728e-09
